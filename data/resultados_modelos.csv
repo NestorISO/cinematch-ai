@@ -1,0 +1,5 @@
+﻿Modelo,MAE,RMSE
+Modelo híbrido,0.4955,0.6205
+Basado en contenido,0.5135,0.6463
+Popularidad ajustada,0.5347,0.669
+Filtrado colaborativo SVD,0.5382,0.677

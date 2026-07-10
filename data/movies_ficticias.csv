@@ -1,0 +1,181 @@
+﻿movieId,title,year,genres
+1,Silencioso Planeta (1992),1992,Drama
+2,Infinito Ciudad (2021),2021,Animación|Comedia
+3,Eterno Guardián (1996),1996,Ciencia ficción|Comedia
+4,Nocturno Ciudad (2016),2016,Aventura|Fantasía
+5,Dorado Reino (2006),2006,Ciencia ficción
+6,Último Reino (1991),1991,Animación|Aventura
+7,Infinito Planeta (2001),2001,Aventura
+8,Silencioso Horizonte (2009),2009,Acción|Crimen
+9,Secreto Corazón (2025),2025,Acción
+10,Silencioso Horizonte (2014),2014,Aventura|Terror
+11,Silencioso Horizonte (2005),2005,Ciencia ficción|Comedia
+12,Perdido Planeta (2019),2019,Fantasía
+13,Secreto Ciudad (2016),2016,Acción|Aventura
+14,Secreto Destino (2001),2001,Acción|Animación
+15,Silencioso Código (2025),2025,Animación|Comedia|Crimen
+16,Eterno Enigma (1996),1996,Romance
+17,Nocturno Guardián (2018),2018,Romance
+18,Silencioso Planeta (2008),2008,Aventura
+19,Imposible Horizonte (2023),2023,Comedia|Crimen|Terror
+20,Silencioso Reino (2019),2019,Ciencia ficción|Fantasía
+21,Dorado Destino (2022),2022,Acción|Ciencia ficción|Fantasía
+22,Final Guardián (2017),2017,Ciencia ficción|Crimen
+23,Rojo Enigma (1992),1992,Animación|Crimen
+24,Último Reino (1998),1998,Ciencia ficción|Fantasía|Terror
+25,Final Planeta (2013),2013,Comedia
+26,Dorado Laberinto (2002),2002,Animación|Ciencia ficción
+27,Infinito Ciudad (2018),2018,Aventura|Ciencia ficción
+28,Dorado Reino (2020),2020,Crimen
+29,Infinito Planeta (1999),1999,Acción|Crimen
+30,Dorado Planeta (2002),2002,Acción|Crimen
+31,Silencioso Sueño (2005),2005,Fantasía
+32,Oculto Sueño (1996),1996,Acción|Terror
+33,Eterno Enigma (2018),2018,Comedia
+34,Dorado Horizonte (1994),1994,Comedia|Fantasía
+35,Dorado Código (2008),2008,Acción|Aventura
+36,Rojo Viaje (2014),2014,Animación|Terror
+37,Dorado Laberinto (1991),1991,Animación|Ciencia ficción
+38,Nocturno Código (2021),2021,Fantasía
+39,Oculto Planeta (1993),1993,Drama|Fantasía
+40,Último Horizonte (2002),2002,Aventura|Ciencia ficción
+41,Último Enigma (2013),2013,Comedia|Drama
+42,Nocturno Guardián (2003),2003,Drama|Terror
+43,Rojo Sueño (2020),2020,Terror
+44,Último Planeta (2024),2024,Acción|Romance
+45,Secreto Horizonte (2000),2000,Acción|Fantasía
+46,Perdido Reino (2017),2017,Romance
+47,Último Destino (2015),2015,Fantasía|Romance
+48,Nocturno Laberinto (2010),2010,Crimen|Drama
+49,Último Ciudad (2021),2021,Ciencia ficción
+50,Dorado Enigma (2020),2020,Animación|Comedia|Drama
+51,Infinito Ciudad (2011),2011,Drama|Terror
+52,Nocturno Corazón (1993),1993,Drama|Fantasía
+53,Silencioso Ciudad (1990),1990,Acción
+54,Perdido Ciudad (2001),2001,Comedia|Fantasía
+55,Final Planeta (2022),2022,Terror
+56,Imposible Horizonte (2020),2020,Comedia
+57,Rojo Laberinto (1998),1998,Ciencia ficción
+58,Dorado Enigma (1998),1998,Acción|Crimen
+59,Dorado Sueño (1996),1996,Drama|Romance
+60,Último Sueño (2009),2009,Ciencia ficción
+61,Rojo Corazón (2016),2016,Acción|Aventura|Crimen
+62,Último Destino (2020),2020,Terror
+63,Silencioso Destino (2002),2002,Acción|Animación
+64,Nocturno Guardián (1992),1992,Acción|Animación
+65,Oculto Laberinto (2003),2003,Animación|Terror
+66,Final Enigma (2010),2010,Acción|Terror
+67,Silencioso Horizonte (2023),2023,Acción
+68,Secreto Laberinto (2016),2016,Comedia|Fantasía
+69,Imposible Viaje (2020),2020,Comedia|Fantasía
+70,Imposible Ciudad (2004),2004,Drama
+71,Oculto Guardián (2018),2018,Romance
+72,Oculto Enigma (1993),1993,Aventura|Comedia|Crimen
+73,Eterno Viaje (2000),2000,Acción|Fantasía
+74,Último Ciudad (2023),2023,Acción|Ciencia ficción
+75,Final Ciudad (2015),2015,Acción|Fantasía
+76,Eterno Destino (2016),2016,Acción|Animación|Ciencia ficción
+77,Secreto Viaje (2005),2005,Animación|Comedia
+78,Infinito Horizonte (1992),1992,Aventura|Comedia
+79,Oculto Laberinto (2025),2025,Drama|Romance
+80,Rojo Destino (2013),2013,Ciencia ficción|Crimen|Fantasía
+81,Oculto Viaje (1992),1992,Drama|Romance
+82,Eterno Código (2003),2003,Ciencia ficción|Crimen|Terror
+83,Infinito Laberinto (1998),1998,Comedia|Terror
+84,Final Laberinto (1994),1994,Ciencia ficción|Comedia|Terror
+85,Silencioso Viaje (1991),1991,Aventura|Terror
+86,Dorado Ciudad (1996),1996,Comedia
+87,Infinito Código (2007),2007,Ciencia ficción
+88,Imposible Enigma (2006),2006,Acción
+89,Infinito Horizonte (2010),2010,Fantasía
+90,Final Reino (2008),2008,Animación|Fantasía|Romance
+91,Secreto Destino (2015),2015,Acción
+92,Nocturno Enigma (1996),1996,Fantasía
+93,Imposible Planeta (2011),2011,Ciencia ficción|Crimen
+94,Infinito Código (1991),1991,Aventura|Crimen
+95,Nocturno Destino (1995),1995,Fantasía
+96,Secreto Horizonte (2016),2016,Comedia|Crimen
+97,Perdido Laberinto (2005),2005,Romance|Terror
+98,Perdido Planeta (2023),2023,Aventura
+99,Dorado Corazón (1999),1999,Animación|Ciencia ficción
+100,Eterno Guardián (2018),2018,Acción|Animación|Ciencia ficción
+101,Último Código (1990),1990,Comedia|Romance
+102,Último Ciudad (2006),2006,Animación|Terror
+103,Último Sueño (1995),1995,Ciencia ficción|Crimen|Fantasía
+104,Dorado Código (2017),2017,Drama
+105,Silencioso Código (2013),2013,Drama|Romance
+106,Eterno Ciudad (2008),2008,Comedia
+107,Último Ciudad (1992),1992,Acción|Drama
+108,Último Horizonte (2017),2017,Acción|Romance
+109,Perdido Planeta (2012),2012,Ciencia ficción|Crimen
+110,Eterno Horizonte (2020),2020,Crimen|Fantasía
+111,Nocturno Planeta (2019),2019,Aventura|Comedia
+112,Nocturno Viaje (2002),2002,Crimen
+113,Oculto Reino (2021),2021,Drama|Terror
+114,Secreto Viaje (2013),2013,Acción|Ciencia ficción|Drama
+115,Oculto Ciudad (2021),2021,Acción|Aventura
+116,Nocturno Enigma (2014),2014,Comedia|Crimen
+117,Final Ciudad (2019),2019,Acción|Aventura|Crimen
+118,Secreto Guardián (2016),2016,Terror
+119,Dorado Laberinto (1993),1993,Animación|Drama|Terror
+120,Nocturno Horizonte (2018),2018,Aventura|Fantasía|Terror
+121,Eterno Reino (2014),2014,Ciencia ficción|Crimen
+122,Nocturno Guardián (1993),1993,Ciencia ficción
+123,Final Horizonte (2021),2021,Drama
+124,Secreto Planeta (2013),2013,Fantasía
+125,Rojo Ciudad (2014),2014,Acción|Crimen|Romance
+126,Nocturno Laberinto (2019),2019,Acción|Aventura|Fantasía
+127,Silencioso Reino (2015),2015,Acción|Crimen
+128,Perdido Enigma (2020),2020,Acción|Ciencia ficción
+129,Perdido Enigma (2013),2013,Acción|Aventura|Romance
+130,Perdido Destino (2021),2021,Aventura|Terror
+131,Imposible Laberinto (2022),2022,Terror
+132,Imposible Laberinto (1991),1991,Crimen|Fantasía
+133,Secreto Guardián (1999),1999,Animación|Crimen
+134,Final Viaje (1999),1999,Crimen|Fantasía|Terror
+135,Dorado Enigma (2016),2016,Fantasía
+136,Nocturno Corazón (2006),2006,Crimen
+137,Eterno Sueño (2015),2015,Drama
+138,Eterno Reino (2024),2024,Crimen|Fantasía
+139,Último Ciudad (2005),2005,Drama|Romance
+140,Infinito Corazón (2012),2012,Romance|Terror
+141,Oculto Guardián (2024),2024,Aventura|Fantasía|Romance
+142,Nocturno Guardián (2000),2000,Aventura|Terror
+143,Perdido Destino (2025),2025,Ciencia ficción|Fantasía
+144,Secreto Destino (2011),2011,Acción|Aventura
+145,Nocturno Ciudad (1999),1999,Animación|Aventura|Comedia
+146,Secreto Destino (2010),2010,Crimen
+147,Oculto Reino (2025),2025,Acción|Animación
+148,Secreto Planeta (2022),2022,Terror
+149,Oculto Código (2009),2009,Animación|Ciencia ficción
+150,Rojo Enigma (2017),2017,Comedia|Crimen
+151,Perdido Corazón (2004),2004,Fantasía|Romance
+152,Nocturno Enigma (2025),2025,Crimen|Drama
+153,Imposible Corazón (2010),2010,Acción|Drama
+154,Dorado Reino (2015),2015,Ciencia ficción|Crimen
+155,Nocturno Enigma (1997),1997,Ciencia ficción|Comedia|Romance
+156,Dorado Guardián (2016),2016,Aventura|Fantasía|Romance
+157,Silencioso Sueño (1995),1995,Acción|Crimen
+158,Último Horizonte (1998),1998,Crimen
+159,Eterno Corazón (1990),1990,Aventura|Comedia
+160,Infinito Planeta (2003),2003,Ciencia ficción|Comedia
+161,Imposible Sueño (2006),2006,Acción|Fantasía
+162,Infinito Laberinto (1999),1999,Aventura
+163,Silencioso Planeta (2015),2015,Acción|Aventura
+164,Último Destino (2006),2006,Aventura|Drama
+165,Eterno Código (2008),2008,Acción|Comedia
+166,Oculto Código (2019),2019,Aventura
+167,Silencioso Sueño (2002),2002,Aventura|Crimen
+168,Imposible Viaje (2024),2024,Ciencia ficción|Comedia|Drama
+169,Oculto Guardián (2013),2013,Animación
+170,Perdido Reino (1997),1997,Acción|Crimen
+171,Perdido Código (2001),2001,Animación|Drama
+172,Rojo Horizonte (2000),2000,Ciencia ficción|Crimen|Drama
+173,Secreto Laberinto (2001),2001,Terror
+174,Silencioso Corazón (2001),2001,Aventura
+175,Infinito Enigma (2008),2008,Aventura
+176,Final Ciudad (2014),2014,Animación|Comedia
+177,Perdido Laberinto (1993),1993,Comedia
+178,Perdido Viaje (2003),2003,Drama|Romance
+179,Rojo Sueño (2007),2007,Acción|Aventura
+180,Infinito Código (1993),1993,Acción|Crimen

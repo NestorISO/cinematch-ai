@@ -1,0 +1,12 @@
+﻿Control de limpieza,Cantidad
+Películas: registros iniciales,188
+Películas: duplicados exactos eliminados,5
+Películas: títulos nulos eliminados,3
+Películas: registros finales,180
+Calificaciones: registros iniciales,19190
+Calificaciones: duplicados exactos eliminados,220
+Calificaciones: valores nulos eliminados,20
+Calificaciones: valores fuera de rango eliminados,18
+Calificaciones: movieId inexistente eliminado,15
+Calificaciones: userId inválido eliminado,10
+Calificaciones: registros finales,18907

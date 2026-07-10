@@ -1,0 +1,11 @@
+﻿userId,movieId,title,genres,year,pred_popularity,pred_content,pred_svd,hybrid_score
+25,151,Perdido Corazón (2004),Fantasía|Romance,2004,3.825,4.005,3.684,3.926
+25,177,Perdido Laberinto (1993),Comedia,1993,3.638,4.0,3.611,3.854
+25,166,Oculto Código (2019),Aventura,2019,3.45,4.091,3.525,3.838
+25,71,Oculto Guardián (2018),Romance,2018,3.335,4.125,3.787,3.832
+25,4,Nocturno Ciudad (2016),Aventura|Fantasía,2016,3.517,3.988,4.058,3.826
+25,141,Oculto Guardián (2024),Aventura|Fantasía|Romance,2024,3.401,4.034,3.788,3.8
+25,13,Secreto Ciudad (2016),Acción|Aventura,2016,3.695,3.849,3.942,3.8
+25,108,Último Horizonte (2017),Acción|Romance,2017,3.634,3.866,3.89,3.786
+25,17,Nocturno Guardián (2018),Romance,2018,3.215,4.125,3.685,3.784
+25,98,Perdido Planeta (2023),Aventura,2023,3.208,4.091,3.916,3.773

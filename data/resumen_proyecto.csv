@@ -1,0 +1,11 @@
+﻿Indicador,Resultado
+Cantidad de películas,180
+Cantidad de usuarios,360
+Cantidad de calificaciones,18907
+Promedio general de calificación,3.346
+Registros de entrenamiento y validación,16233
+Registros de prueba,2674
+Ponderación popularidad,0.35
+Ponderación contenido,0.6
+Ponderación SVD,0.05
+Mejor modelo según RMSE,Modelo híbrido
